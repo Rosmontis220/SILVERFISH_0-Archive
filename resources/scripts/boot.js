@@ -119,7 +119,8 @@
       'archive/number-of-motion/files/local-copy.html',
       'viewer.html?path=resources%2Flocalized%2Fforecast-v1%2Findex.html', 'viewer.html?path=resources%2Flocalized%2Fforecast-v2%2Findex.html',
       'viewer.html?path=archive%2Fpostal-terminal%2Fv1%2Findex.html', 'viewer.html?path=archive%2Fpostal-terminal%2Fv2%2Findex.html',
-      'viewer.html?path=archive%2Fpostal-terminal%2Fv3%2Findex.html', 'viewer.html?path=archive%2Fpostal-terminal%2Fv4%2Findex.html', 'viewer.html?path=archive%2Fpostal-terminal%2Fv5%2Findex.html'
+      'viewer.html?path=archive%2Fpostal-terminal%2Fv3%2Findex.html', 'viewer.html?path=archive%2Fpostal-terminal%2Fv4%2Findex.html', 'viewer.html?path=archive%2Fpostal-terminal%2Fv5%2Findex.html',
+      'viewer.html?path=archive%2Fpostal-terminal%2Fv6%2Findex.html'
     ];
     const totalFiles = PRELOAD_FILES.length;
     let doneFiles = 0;
@@ -193,4 +194,3 @@
     };
     window.requestAnimationFrame(tick);
   })();
-

@@ -36,8 +36,11 @@
       '邮路终端 v3': '不需要开门。',
       '邮路终端 v4': '不需要归档。',
       '邮路终端 v5': '不需要签署。',
+      '邮路终端 v6': '不需要等待。',
       'first-stamp.png': '不需要盖章。',
       'unattributed-attachment.png': '不需要署名。',
+      'waiting.png': '不需要等待。',
+      'december.png': '不需要过节。',
       'life-flow.mp3': '不需要循环。',
       'starrev-stamp.png': '不需要点亮。',
       'night-route-signal.m4a': '不需要收听。',
@@ -118,4 +121,3 @@
       });
     }
   })();
-

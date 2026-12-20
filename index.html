@@ -53,6 +53,26 @@
       font-display: swap;
     }
 
+    /* 原子集漏掉的几个常用字（寄 / 控 / 驻 / 例 / 圈 / 演）补一小包，
+       用 unicode-range 限定只在这些码位生效，命中后才下载 */
+    @font-face {
+      font-family: 'Source Han Sans CN';
+      src: url('resources/fonts/source-han-sans-cn-medium-ext.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+4F8B, U+5708, U+5BC4, U+63A7, U+6F14, U+9A7B;
+    }
+
+    @font-face {
+      font-family: 'Source Han Serif CN';
+      src: url('resources/fonts/source-han-serif-cn-heavy-ext.woff2') format('woff2');
+      font-weight: 900;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+4F8B, U+5708, U+5BC4, U+63A7, U+6F14, U+9A7B;
+    }
+
     :root {
       --bg-dark: #0a0a0a;
       --bg-light: #eaebed;
@@ -2298,12 +2318,12 @@
     <div class="module-main">
       <div class="series-head">
         <h2 class="series-name"><span class="no">04</span><span class="series-title">邮路终端 / POSTAL ROUTE TERMINAL</span></h2>
-        <span class="series-count">5 RECORDS</span>
+        <span class="series-count">6 RECORDS</span>
       </div>
       <div class="card-grid">
         <div class="entry-card postal-card" id="postal-card" data-state="empty" role="link" tabindex="0" aria-label="进入邮路终端">
           <div class="card-kicker" id="postal-kicker">POSTAL // TERMINAL</div>
-          <h3 class="card-title" id="postal-title">邮路终端 v<input class="postal-version" id="postal-version" type="text" inputmode="numeric" maxlength="2" value="" placeholder="1-5" autocomplete="off" spellcheck="false" aria-label="输入邮路终端版本，可填 1 至 5" title="可填 1 至 5"></h3>
+          <h3 class="card-title" id="postal-title">邮路终端 v<input class="postal-version" id="postal-version" type="text" inputmode="numeric" maxlength="2" value="" placeholder="1-6" autocomplete="off" spellcheck="false" aria-label="输入邮路终端版本，可填 1 至 6" title="可填 1 至 6"></h3>
           <p class="card-desc" id="postal-desc">POSTAL ROUTE TERMINAL<br>本地邮票收集界面<br>请在上方输入版本</p>
           <div class="postal-card-actions">
             <div class="card-enter">Open Record <span>→</span></div>
@@ -2351,7 +2371,7 @@
     <div class="module-main">
       <div class="series-head">
         <h2 class="series-name"><span class="no">06</span><span class="series-title">文件下载 / DOWNLOADS</span></h2>
-        <span class="series-count">21 FILES</span>
+        <span class="series-count">23 FILES</span>
       </div>
       <div class="download-tools" role="search" aria-label="文件下载筛选">
         <div class="download-filters" role="group" aria-label="按文件类型筛选">
@@ -2369,11 +2389,11 @@
           </svg>
           <input class="download-search" id="download-search" type="search" aria-label="搜索下载文件" placeholder="搜索文件名、格式或说明" autocomplete="off" spellcheck="false">
         </label>
-        <span class="download-result-count" id="download-result-count" aria-live="polite">显示 21 / 21 个文件</span>
+        <span class="download-result-count" id="download-result-count" aria-live="polite">显示 23 / 23 个文件</span>
       </div>
       <div class="download-pager" aria-label="文件分页">
         <button class="download-page-button" id="download-prev" type="button" aria-label="上一页">←</button>
-        <span class="download-page-status" id="download-page-status" aria-live="polite">第 1 / 4 页</span>
+        <span class="download-page-status" id="download-page-status" aria-live="polite">第 1 / 6 页</span>
         <button class="download-page-button" id="download-next" type="button" aria-label="下一页">→</button>
       </div>
       <div class="card-grid card-grid--clamp2" id="download-grid">
@@ -2597,6 +2617,28 @@
           <div class="card-enter">Download <span>↓</span></div>
         </a>
 
+        <a href="resources/images/postal-terminal/waiting.png" class="entry-card download-card" data-download-type="image" data-download-search="waiting.png png 图像 漫长等待 THE LONG WAIT 邮路终端 v6 第六枚邮票" download>
+          <div class="card-kicker">IMAGE // THE LONG WAIT</div>
+          <h3 class="card-title">waiting.png</h3>
+          <p class="card-desc">
+            1.8 MB · png · 漫长等待<br>
+            <span class="card-source">归属：邮路终端 v6</span><br>
+            邮路终端 v6 第六枚邮票
+          </p>
+          <div class="card-enter">Download <span>↓</span></div>
+        </a>
+
+        <a href="resources/images/postal-terminal/december.png" class="entry-card download-card" data-download-type="image" data-download-search="december.png png 图像 圣诞节快乐 MERRY CHRISTMAS 邮路终端 v6 第八枚邮票" download>
+          <div class="card-kicker">IMAGE // MERRY CHRISTMAS</div>
+          <h3 class="card-title">december.png</h3>
+          <p class="card-desc">
+            3.7 MB · png · 圣诞节快乐<br>
+            <span class="card-source">归属：邮路终端 v6</span><br>
+            邮路终端 v6 第八枚邮票
+          </p>
+          <div class="card-enter">Download <span>↓</span></div>
+        </a>
+
         <a href="resources/images/avatar_silverfish.jpg" class="entry-card download-card" data-download-type="image" data-download-search="resources/images/avatar_silverfish.jpg jpg jpeg 图像 头像 站点图标 logo SILVERFISH_0" download>
           <div class="card-kicker">IMAGE // AVATAR</div>
           <h3 class="card-title">resources/images/avatar_silverfish.jpg</h3>
@@ -2616,23 +2658,9 @@
     <div class="module-main">
       <div class="series-head">
         <h2 class="series-name"><span class="no">07</span><span class="series-title">杂项 / MISC</span></h2>
-        <span class="series-count">8 LINKS</span>
+        <span class="series-count">6 LINKS</span>
       </div>
       <div class="card-grid">
-        <a href="https://space.bilibili.com/3493126603803061" class="entry-card" target="_blank" rel="noopener">
-          <div class="card-kicker">BILIBILI // XIKM HLQA ONYIEN</div>
-          <h3 class="card-title">B站 · XIKM HLQA ONYIEN</h3>
-          <p class="card-desc">space.bilibili.com/3493126603803061</p>
-          <div class="card-enter">Open Link <span>↗</span></div>
-        </a>
-
-        <a href="https://m.douyin.com/share/user/MS4wLjABAAAAFsc9Uu7dbUOhlt6ndMmZ3qENY2Vtf5-E1vQQ6sGt4YcvVmTaj6nB3_Xt_uQLPAvl" class="entry-card" target="_blank" rel="noopener">
-          <div class="card-kicker">DOUYIN // VHQ-4K/19</div>
-          <h3 class="card-title">抖音 · VHQ-4K/19</h3>
-          <p class="card-desc">分享主页链接</p>
-          <div class="card-enter">Open Link <span>↗</span></div>
-        </a>
-
         <a href="https://docs.qq.com/doc/DZURVVXJkS1NZWFNq" class="entry-card" target="_blank" rel="noopener">
           <div class="card-kicker">TENCENT DOCS // PUZZLE</div>
           <h3 class="card-title">XIKM HLQA ONYIEN 解谜</h3>
@@ -2754,14 +2782,14 @@
 <script src="resources/scripts/scroll-engine.js?v=2"></script>
 
 <script src="resources/scripts/text-type.js?v=1"></script>
-<script src="resources/scripts/boot.js?v=2"></script>
+<script src="resources/scripts/boot.js?v=3"></script>
 
-<script src="resources/scripts/theme.js"></script>
+<script src="resources/scripts/theme.js?v=3"></script>
 <script src="resources/scripts/modules.js?v=2"></script>
 <script src="resources/scripts/downloads.js?v=2"></script>
 <script src="resources/scripts/sound-toggle.js"></script>
 <script src="resources/scripts/music-lifecycle.js"></script>
-<script src="resources/scripts/postal-picker.js"></script>
+<script src="resources/scripts/postal-picker.js?v=3"></script>
    <script src="resources/scripts/decrypt-text.js?v=2"></script>
    <script src="resources/scripts/mobile-carousel.js?v=2"></script>
   <script src="resources/scripts/home.js"></script>

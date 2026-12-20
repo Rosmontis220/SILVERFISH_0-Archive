@@ -347,6 +347,91 @@
       "sha256": "86f9306f1afc3be4f6575bbe66c5dbfe4c9d6f4f8037f1608a574dee211c3ad9"
     },
     {
+      "path": "archive/postal-terminal/v6/.nojekyll",
+      "bytes": 15,
+      "sha256": "5631b601d419cc03976f91dd8195d9b030340faf1fb6ee3d0d9824f5e7d113ff"
+    },
+    {
+      "path": "archive/postal-terminal/v6/404.html",
+      "bytes": 217954,
+      "sha256": "caa531b288399259d80f98116d4d8093a1b7297f37f1155b8961bd3acb3119ba"
+    },
+    {
+      "path": "archive/postal-terminal/v6/courier-record.bin",
+      "bytes": 20338,
+      "sha256": "748225ff91699a85bce799fa5983ea90aed306d08cd8016542e1d24dec114b2c"
+    },
+    {
+      "path": "archive/postal-terminal/v6/december.bin",
+      "bytes": 3741972,
+      "sha256": "a53b7064159eeda27705d0602bdcc59261af3a3bfcb5111aa1ca5c18c1498028"
+    },
+    {
+      "path": "archive/postal-terminal/v6/diagnosis.bin",
+      "bytes": 3223481,
+      "sha256": "219e54b55443e3af21b5ae4bef926ba392a255531644fc15aed37d5f89bffda5"
+    },
+    {
+      "path": "archive/postal-terminal/v6/index.html",
+      "bytes": 217954,
+      "sha256": "caa531b288399259d80f98116d4d8093a1b7297f37f1155b8961bd3acb3119ba"
+    },
+    {
+      "path": "archive/postal-terminal/v6/joint-disposition.bin",
+      "bytes": 2075678,
+      "sha256": "f8fa99b00c08eed2b0de444d492d803fa2afa607b0b44174a7acd6b2cdf6d9c9"
+    },
+    {
+      "path": "archive/postal-terminal/v6/night-route-signal.bin",
+      "bytes": 3618632,
+      "sha256": "4b0425c26570ad2d921cd2fd3d6cc4c8427fc9b0788aa0a5e07413a1ec3054e1"
+    },
+    {
+      "path": "archive/postal-terminal/v6/r0.bin",
+      "bytes": 3041810,
+      "sha256": "cfc44a3751227c131b45ae2a28c71916b921c7594cfd6f9764f2688c0dd67076"
+    },
+    {
+      "path": "archive/postal-terminal/v6/r1.bin",
+      "bytes": 3047597,
+      "sha256": "f74a6b199a4ebb4ffbcf59c3de28f390d2935075eb238f31acd5800c60067fdb"
+    },
+    {
+      "path": "archive/postal-terminal/v6/r2.bin",
+      "bytes": 7843346,
+      "sha256": "721b78a8521e7837988402a4460eaabeacc4234a7ae669d8f8f6d7d8b5e89290"
+    },
+    {
+      "path": "archive/postal-terminal/v6/return-portrait.bin",
+      "bytes": 52659,
+      "sha256": "ae985e7b818761b03a964b71bfea93f31268c584ab7038082d67301913ee64dc"
+    },
+    {
+      "path": "archive/postal-terminal/v6/route-echo-cinder.bin",
+      "bytes": 4091438,
+      "sha256": "63978305446fc4804ff80cc8f91dc5b743a3b1b45f2abc2d693e68b2eb3f8aba"
+    },
+    {
+      "path": "archive/postal-terminal/v6/route-echo-lotus.bin",
+      "bytes": 3874121,
+      "sha256": "a1fd0a0bdfe301ebf3a5de92e406e664dba76c5b083303fed478e3f96c222467"
+    },
+    {
+      "path": "archive/postal-terminal/v6/unattributed-attachment.bin",
+      "bytes": 3045752,
+      "sha256": "e838da287f3a64bd6825f10ffa8c9314152c1625e804155d358536726f2af26f"
+    },
+    {
+      "path": "archive/postal-terminal/v6/unposted-gate.bin",
+      "bytes": 3215174,
+      "sha256": "86f9306f1afc3be4f6575bbe66c5dbfe4c9d6f4f8037f1608a574dee211c3ad9"
+    },
+    {
+      "path": "archive/postal-terminal/v6/waiting.bin",
+      "bytes": 1828203,
+      "sha256": "d537bca6c7469b5940068e23c66ec0bdb9fabaae62ada2902620a6ca308625ec"
+    },
+    {
       "path": "archive/wiki/v1/404.html",
       "bytes": 1386,
       "sha256": "78f3f5fe39d8349dfc97faf2e88e14056f59edd442cb5846261c38ddefc3be8e"
@@ -452,9 +537,19 @@
       "sha256": "a14edbb39a98f0a54293360b945723e3d97ceea6d10cfb01c725c4ee504baa06"
     },
     {
+      "path": "resources/fonts/source-han-sans-cn-medium-ext.woff2",
+      "bytes": 2028,
+      "sha256": "b20fa268e8c2e6bd23b40110d748c137a73f946036a0e1fb0e92050cff3a4f31"
+    },
+    {
       "path": "resources/fonts/source-han-sans-cn-medium.woff2",
       "bytes": 178508,
       "sha256": "0526a3107338def17361b81f1946f1b313e0f5bbaf0ffbbe2d0cb348ab23dea5"
+    },
+    {
+      "path": "resources/fonts/source-han-serif-cn-heavy-ext.woff2",
+      "bytes": 2616,
+      "sha256": "7e9f0ca51ce150638d7226c4afdc884be313e474659506515a4427f1dce51ac8"
     },
     {
       "path": "resources/fonts/source-han-serif-cn-heavy.woff2",
@@ -467,6 +562,16 @@
       "sha256": "2a7185bffa0bf9e0b7ebf69c3df5faca3e26f2de5a0cdc712c006f41010f618d"
     },
     {
+      "path": "resources/images/contour-lines-dark.svg",
+      "bytes": 50354,
+      "sha256": "3fc6f9806c6237a1fe702ae38afc50d98d7634dac3354baa8c3bad9e9c01fe82"
+    },
+    {
+      "path": "resources/images/contour-lines.svg",
+      "bytes": 50351,
+      "sha256": "d4c1816ef35a54711cc7e47c3b31d6c8098e0c05d7580d180187cff10f591e1a"
+    },
+    {
       "path": "resources/images/crimson-background.webp",
       "bytes": 65374,
       "sha256": "652f7fe6320b4389474cc65e570034105beb7e0fc6c15600aab0fcb1a218c395"
@@ -475,6 +580,11 @@
       "path": "resources/images/postal-terminal/courier-record.jpg",
       "bytes": 20322,
       "sha256": "e18f1a23f99aac25602531eb774b2ca8824d06d6e7f497b9189c99c5060e24b7"
+    },
+    {
+      "path": "resources/images/postal-terminal/december.png",
+      "bytes": 3741956,
+      "sha256": "6b0979643f704f48670d107a4143152b290bfa153f35ab1093ed558e19c3172c"
     },
     {
       "path": "resources/images/postal-terminal/return-portrait.jpg",
@@ -495,6 +605,11 @@
       "path": "resources/images/postal-terminal/unposted-gate.png",
       "bytes": 3215158,
       "sha256": "fb2b61f4cb6aef5fd2d9daf97d14da9d7f4b8b31cd843425f93020619eb2c1d4"
+    },
+    {
+      "path": "resources/images/postal-terminal/waiting.png",
+      "bytes": 1828187,
+      "sha256": "0f28c46cb94fb1e3814b2e451039e89f4e4d052fc4c74ec60e8d5b7f5b97c772"
     },
     {
       "path": "resources/localized/forecast-v1/index.html",
@@ -543,8 +658,8 @@
     },
     {
       "path": "resources/scripts/boot.js",
-      "bytes": 7125,
-      "sha256": "60aeaa0d5e87cec3880fdc2a056c48c87ed5cf050e80d1e661911f783ee48815"
+      "bytes": 8858,
+      "sha256": "600d4e9da794684fcc840b065869cf3ec924b36ac5fe29e988ae9ad672b0359b"
     },
     {
       "path": "resources/scripts/decrypt-text.js",
@@ -587,9 +702,14 @@
       "sha256": "25ff6ea479d8b126bfad815c0eb25abbe334b0902a67d88fef3b3e6cbcfb5315"
     },
     {
+      "path": "resources/scripts/pixel-spinner.js",
+      "bytes": 1411,
+      "sha256": "966f515f268e5b22df38794dcb599a4852417cd981cf7d1d24cd1a511257bbbc"
+    },
+    {
       "path": "resources/scripts/postal-console/README.md",
-      "bytes": 971,
-      "sha256": "c12ca6c2ecd7dd329f352b9c83a74893da4b7cfab5468b3edd5e83c857279cea"
+      "bytes": 1153,
+      "sha256": "36dc6f5753261323261d3d990541e917edb48f7018d64445486f4509543dcc96"
     },
     {
       "path": "resources/scripts/postal-console/console.css",
@@ -598,18 +718,18 @@
     },
     {
       "path": "resources/scripts/postal-console/console.js",
-      "bytes": 13623,
-      "sha256": "d65661ba61e5e0e969003905b85134502566a4376240a66cb1177a7f45cf5e5f"
+      "bytes": 15486,
+      "sha256": "1a1c6b9b1199c1970b99710ee30c68fd38934552781d448742ca0f55f01dbb1e"
     },
     {
       "path": "resources/scripts/postal-picker.js",
-      "bytes": 5550,
-      "sha256": "c458f57e2633e6b5d20b608195053abc6476bbcb035e441025adb7cac4c538f7"
+      "bytes": 5853,
+      "sha256": "6b400feba84123d2497a4ee09ca900528bbb5ffd24b5066ab66c7f657150fe22"
     },
     {
       "path": "resources/scripts/scroll-engine.js",
-      "bytes": 9269,
-      "sha256": "0ad76e22972fbb74b9061f406f16b037a5803e2508cd5deb150ecc8ed868e65e"
+      "bytes": 10066,
+      "sha256": "08972b46efff1ed13dd39a33d65f92747ffbcd391dc1bef8a863a6e732e9256c"
     },
     {
       "path": "resources/scripts/sfx-home.js",
@@ -627,14 +747,19 @@
       "sha256": "adb91b68ea7ae8c6226238ad6cf9419bacfefa271169dddab631ec317c3de0c0"
     },
     {
+      "path": "resources/scripts/text-type.js",
+      "bytes": 12236,
+      "sha256": "caede7771bc17b0d67c7b274e61d5186b79abc8939a52296a4c26d356f04e670"
+    },
+    {
       "path": "resources/scripts/theme-init.js",
       "bytes": 376,
       "sha256": "3822eb75d3fa576e3cddd68bf3c5176f60f07a3d3a25861cb768e7e899bd418c"
     },
     {
       "path": "resources/scripts/theme.js",
-      "bytes": 5342,
-      "sha256": "cf3c2839e8c61abc19624715ccac9076dd47b5d43ca561ad436a8b2159a99cae"
+      "bytes": 5477,
+      "sha256": "62bd4b71ff6c0d3144d4608576121a11c49165b3e8e62e1492fd60d7ee18bcca"
     },
     {
       "path": "resources/scripts/vendor/README.md",
@@ -648,8 +773,8 @@
     },
     {
       "path": "resources/scripts/viewer.js",
-      "bytes": 2652,
-      "sha256": "792a6e6155368da63ee7b223d936f63f6e087a32e15118a4ba2afd7b3501fe7c"
+      "bytes": 3818,
+      "sha256": "b2d889ff528c388ecdc78fd56dfb9708d9cb900cbb22b8b6a87508f301754c94"
     },
     {
       "path": "resources/sfx/legacy/arrow_click.a72c10.mp3",

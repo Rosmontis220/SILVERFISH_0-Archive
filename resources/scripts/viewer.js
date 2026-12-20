@@ -9,11 +9,11 @@
     return;
   }
   const sourceUrl = new URL(path, location.href);
-  const versionMatch = path.match(/^archive\/postal-terminal\/v([1-5])\//i);
+  const versionMatch = path.match(/^archive\/postal-terminal\/v([1-6])\//i);
   const postalVersion = versionMatch ? Number(versionMatch[1]) : 0;
   const scriptsRoot = new URL('resources/scripts/', location.href);
   const returnScript = new URL('archive-return.js', scriptsRoot);
-  const consoleScript = new URL('postal-console/console.js', scriptsRoot);
+  const consoleScript = new URL('postal-console/console.js?v=3', scriptsRoot);
   const sound = key => window.__archiveSfx?.play(key);
   let injected = false;
 

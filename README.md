@@ -16,7 +16,7 @@ SILVERFISH_0-Archive/
 │   ├── wiki/{v1,v2,v3}/
 │   ├── forecast/{v1,v2}/
 │   ├── number-of-motion/files/
-│   └── postal-terminal/{v1,v2,v3,v4,v5}/
+│   └── postal-terminal/{v1,v2,v3,v4,v5,v6}/
 └── resources/                         # 本存档附加资源
     ├── music/                         # 首页与控制台使用的音乐
     ├── sfx/                           # UI 音效及 sources.json
@@ -124,9 +124,14 @@ SILVERFISH_0-Archive/
 | Bender | 编号与计数小字：模块编号、`01 / 09`、分页页码、结果计数、卡片底栏 | `bender.woff2` | 9 KB |
 | 思源黑体 CN Medium | 全部正文与标签：中文正文、说明、归属行、导航、按钮、卡片 kicker、hero 副标题 | `source-han-sans-cn-medium.woff2` | 172 KB |
 | 思源宋体 CN Heavy | 中文标题（真 900）：`series-name` 与 `card-title` | `source-han-serif-cn-heavy.woff2` | 217 KB |
+| 补字包（黑体 / 宋体） | 原子集漏掉的 `例 圈 寄 控 演 驻` 六字，`unicode-range` 限定码位、命中才下载 | `source-han-sans-cn-medium-ext.woff2`、`source-han-serif-cn-heavy-ext.woff2` | 2 KB / 3 KB |
 
 Novecento Wide 是明日方舟的主拉丁字体，Bender 是其基建字体；中文正文与标题分别用思源黑体
 Medium 与思源宋体 Heavy。Novecento 刻意只出现在开头，其余拉丁文字一律走思源黑体。
+
+补字包从 Noto Sans SC 500 / Noto Serif SC 900（与思源同源、字形一致）里裁出，只覆盖两个原
+子集缺失的码位，避免整段中文回落到系统字体；以后新增中文文案可以再用 `fontTools` 读
+`getBestCmap()` 复查。
 
 CSS 按角色分了变量：`--display`（Novecento，仅 hero）、`--title`（大小写安全的标题栈）、
 `--bender`（编号小字）、`--sans-cn`（正文与标签）、`--mono`（终端等宽，Consolas 开头、中文回落思源黑体）。
@@ -228,7 +233,8 @@ pyftsubset SourceHanSansCN-Medium.otf --text-file=chars.txt \
 上游于 2026-09-20 强制重写历史，旧提交 `6b1ea71` / `b65f684` 被新提交 `710fb72` / `bad843c` / `0df8c37` 取代；
 2026-09-25 追加提交 `8559e6f`（`Add files via upload`），页面与资源大幅扩容；
 2026-09-26 再更新 `976cdaa`（`update`），新增第四枚邮票「未署名附件」与一个加密资源。
-因此本存档按版本分目录保留五代：`archive/postal-terminal/v1/`、`archive/postal-terminal/v2/`、`archive/postal-terminal/v3/`、`archive/postal-terminal/v4/` 与 `archive/postal-terminal/v5/`。
+2026-10-03 的 `80cb3ef`（`update`）加入第五枚邮票；2026-12-19 的 `1de0bf8` 与 `d6cf160`（均为 `Add files via upload`）更新页面与加密资源，站内同步接入 06 与 08 两枚新邮票。
+因此本存档按版本分目录保留六代：`archive/postal-terminal/v1/`、`archive/postal-terminal/v2/`、`archive/postal-terminal/v3/`、`archive/postal-terminal/v4/`、`archive/postal-terminal/v5/` 与 `archive/postal-terminal/v6/`。
 
 #### v1（对应上游旧历史 `b65f684`）
 
@@ -341,12 +347,24 @@ v4 资源解密（v4 目录 `index.html` 载荷内嵌密钥，本存档已实测
 
 第五版沿用 v4 的前十项加密资源，并新增 `joint-disposition.bin`，页面与资源已原样保存于 `archive/postal-terminal/v5/`。新增第五枚邮票「首席代理代表 / CHIEF DELEGATE」，使用存储键 `prt_chief_delegate_v1`。解锁入口位于完整终端的「联合处置」文件导入，控制台会自动生成符合原页面文件名校验的 `联合处置决议.txt` 并触发原页面流程。
 
+#### v6（对应上游 `d6cf160`，含 `1de0bf8`）
+
+第六版，`index.html` 与 `404.html` 仍逐字节一致（217,954 字节）；上游于 2026-12-19 连发两次 `Add files via upload`，页面与资源已原样保存于 `archive/postal-terminal/v6/`：
+
+- 混淆参数换新：解密后的脚本载荷由 71,201 字节增至 79,510 字节，FNV-1a 校验值 `1022649692`；32 字节异或密钥直接写在 `K` 里，不再带 `.map(x=>x^167)`
+- 素材表由 11 项增至 **14 项**
+- 本次站内接入 **06 漫长等待 / THE LONG WAIT** 与 **08 圣诞节快乐 / MERRY CHRISTMAS** 两枚邮票的解锁，版本号仍只从 v5 升到 **v6**：
+  - **06 漫长等待 / THE LONG WAIT**（`waiting.bin`，1.8 MB）— 点击进入终端时自动送达；localStorage 键 `sf.winter.0`
+  - **08 圣诞节快乐 / MERRY CHRISTMAS**（`december.bin`，3.7 MB）— 在坐标、提交序列号或路线坐标任一入口输入 `1225`；localStorage 键 `sf.winter.2`
+- 旧存储键全部沿用（`prt_identity_v3`、`prt_first_stamp_v4`、`prt_starrev_v2`、`prt_unposted_gate_v2`、`prt_unattributed_attachment_v1`、`prt_chief_delegate_v1` 等），旧版进度在 v6 继续有效
+- 两枚新邮票解密后的明文 PNG 以规范扩展名放进 `resources/images/postal-terminal/`（`waiting.png`、`december.png`），下载模块由 21 个文件增至 23 个
+
 ### 文件下载 (downloads)
 
 首页第六个模块，把散落在各目录里的随档文件集中成下载入口。`archive/wiki/v1/` 与 `archive/wiki/v2/` 的
-`密码.txt`、`readme.zip` 哈希完全一致，所以只放一份。共 21 个文件，模块上方是分类筛选
+`密码.txt`、`readme.zip` 哈希完全一致，所以只放一份。共 23 个文件，模块上方是分类筛选
 （全部 / 文本 / 音频 / 图像 / 压缩包）与关键词搜索，下面按每页 4 个分页；筛选和搜索作用于
-全部 21 个文件，分页只对筛选后的结果集切页，翻页时卡片按方向从左右滑入。
+全部 23 个文件，分页只对筛选后的结果集切页，翻页时卡片按方向从左右滑入。
 
 每张下载卡片的描述里，「文件大小」那行下方是归属模块行（`.card-source`，等宽小字），再下面是
 文件说明。归属标明这份文件来自首页哪个模块，重名文件靠这一行区分；文件在仓库里的具体位置见
@@ -390,6 +408,8 @@ v4 资源解密（v4 目录 `index.html` 载荷内嵌密钥，本存档已实测
 | `courier-record.jpg` | `archive/postal-terminal/v3/` | 20 KB，邮递员头像 |
 | `unattributed-attachment.png` | `archive/postal-terminal/v4/` | 3.0 MB，未署名附件，邮路终端 v4 第四枚邮票 |
 | `joint-disposition.bin` | `archive/postal-terminal/v5/` | 2.0 MB，联合处置决议原始加密材料，邮路终端 v5 第五枚邮票 |
+| `waiting.png` | `resources/images/postal-terminal/` | 1.8 MB，漫长等待，邮路终端 v6 第六枚邮票 |
+| `december.png` | `resources/images/postal-terminal/` | 3.7 MB，圣诞节快乐，邮路终端 v6 第八枚邮票 |
 | `avatar_silverfish.jpg` | 根目录 | 9.3 KB，站点头像与图标原图 |
 
 `LOCAL_COPY.txt` 原本只以 ZIP 形式内嵌在 `archive/number-of-motion/files/local-copy.html` 里（该页是加密的
@@ -399,10 +419,8 @@ LF 换行、无 BOM，SHA-256 `cc1fe65549b900f46fefa75c47481720114eb8460761e3884
 
 ### 杂项 (MISC)
 
-外部入口，汇总在首页第七个模块：
+外部入口，汇总在首页第七个模块（只保留 SF 自己的内容，档案文明的两个 B 站/抖音账号链接已移除）：
 
-- B站 · XIKM HLQA ONYIEN：`https://space.bilibili.com/3493126603803061`
-- 抖音 · VHQ-4K/19：分享主页链接
 - 腾讯文档 · XIKM HLQA ONYIEN 解谜：`https://docs.qq.com/doc/DZURVVXJkS1NZWFNq`
 - 腾讯文档 · 邮路终端解谜：`https://docs.qq.com/sheet/DVWpFakpIVmFSZkV1`
 - B站 · Silverfish_0：`https://space.bilibili.com/1239867708`
@@ -433,7 +451,7 @@ LF 换行、无 BOM，SHA-256 `cc1fe65549b900f46fefa75c47481720114eb8460761e3884
 ## 使用方法
 
 ### 本地浏览
-直接打开 `index.html`，点击对应版本；网页卡片会进入 `viewer.html`，由外壳挂载返回入口和 v1–v5 邮路控制台。首页邮路卡片输入 `5` 即可打开 v5。
+直接打开 `index.html`，点击对应版本；网页卡片会进入 `viewer.html`，由外壳挂载返回入口和 v1–v6 邮路控制台。首页邮路卡片输入 `6` 即可打开 v6（v1–v5 同理）。
 
 ### 独立访问
 - `viewer.html?path=archive%2Fwiki%2Fv1%2Findex.html` - 20篇原始版本
@@ -444,7 +462,7 @@ LF 换行、无 BOM，SHA-256 `cc1fe65549b900f46fefa75c47481720114eb8460761e3884
 - `viewer.html?path=archive%2Fnumber-of-motion%2Ffiles%2Flast-local-record.html` - 本地记录（加密）
 - `viewer.html?path=archive%2Fnumber-of-motion%2Ffiles%2Flocal-copy.html` - 本地副本
 - `archive/number-of-motion/files/local-continuity-probe-0.1.0.jar` - 本地连续性探针模组下载
-- `viewer.html?path=archive%2Fpostal-terminal%2Fv5%2Findex.html` - 邮路终端 v5（v1–v4 同理）
+- `viewer.html?path=archive%2Fpostal-terminal%2Fv6%2Findex.html` - 邮路终端 v6（v1–v5 同理）
 - `viewer.html?path=resources%2Flocalized%2Fforecast-v1%2Findex.html` - 大黄昏预测第一版汉化
 - `viewer.html?path=resources%2Flocalized%2Fforecast-v2%2Findex.html` - 大黄昏预测第二版汉化
 
