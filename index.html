@@ -53,24 +53,24 @@
       font-display: swap;
     }
 
-    /* 原子集漏掉的几个常用字（例 / 圈 / 圣 / 寄 / 控 / 演 / 漫 / 诞 / 驻）补一小包，
+    /* 原子集漏掉的几个常用字（例 / 圈 / 圣 / 寄 / 控 / 演 / 漫 / 诊 / 诞 / 驻）补一小包，
        用 unicode-range 限定只在这些码位生效，命中后才下载 */
     @font-face {
       font-family: 'Source Han Sans CN';
-      src: url('resources/fonts/source-han-sans-cn-medium-ext.woff2?v=2') format('woff2');
+      src: url('resources/fonts/source-han-sans-cn-medium-ext.woff2?v=3') format('woff2');
       font-weight: 500;
       font-style: normal;
       font-display: swap;
-      unicode-range: U+4F8B, U+5708, U+5723, U+5BC4, U+63A7, U+6F14, U+6F2B, U+8BDE, U+9A7B;
+      unicode-range: U+4F8B, U+5708, U+5723, U+5BC4, U+63A7, U+6F14, U+6F2B, U+8BCA, U+8BDE, U+9A7B;
     }
 
     @font-face {
       font-family: 'Source Han Serif CN';
-      src: url('resources/fonts/source-han-serif-cn-heavy-ext.woff2?v=2') format('woff2');
+      src: url('resources/fonts/source-han-serif-cn-heavy-ext.woff2?v=3') format('woff2');
       font-weight: 900;
       font-style: normal;
       font-display: swap;
-      unicode-range: U+4F8B, U+5708, U+5723, U+5BC4, U+63A7, U+6F14, U+6F2B, U+8BDE, U+9A7B;
+      unicode-range: U+4F8B, U+5708, U+5723, U+5BC4, U+63A7, U+6F14, U+6F2B, U+8BCA, U+8BDE, U+9A7B;
     }
 
     :root {
@@ -2371,7 +2371,7 @@
     <div class="module-main">
       <div class="series-head">
         <h2 class="series-name"><span class="no">06</span><span class="series-title">文件下载 / DOWNLOADS</span></h2>
-        <span class="series-count">23 FILES</span>
+        <span class="series-count">24 FILES</span>
       </div>
       <div class="download-tools" role="search" aria-label="文件下载筛选">
         <div class="download-filters" role="group" aria-label="按文件类型筛选">
@@ -2389,7 +2389,7 @@
           </svg>
           <input class="download-search" id="download-search" type="search" aria-label="搜索下载文件" placeholder="搜索文件名、格式或说明" autocomplete="off" spellcheck="false">
         </label>
-        <span class="download-result-count" id="download-result-count" aria-live="polite">显示 23 / 23 个文件</span>
+        <span class="download-result-count" id="download-result-count" aria-live="polite">显示 24 / 24 个文件</span>
       </div>
       <div class="download-pager" aria-label="文件分页">
         <button class="download-page-button" id="download-prev" type="button" aria-label="上一页">←</button>
@@ -2628,6 +2628,17 @@
           <div class="card-enter">Download <span>↓</span></div>
         </a>
 
+        <a href="resources/images/postal-terminal/diagnosis.png" class="entry-card download-card" data-download-type="image" data-download-search="diagnosis.png png 图像 网络诊断 NETWORK DIAGNOSTICS 邮路终端 v6 第七枚邮票" download>
+          <div class="card-kicker">IMAGE // NETWORK DIAGNOSTICS</div>
+          <h3 class="card-title">diagnosis.png</h3>
+          <p class="card-desc">
+            3.2 MB · png · 网络诊断<br>
+            <span class="card-source">归属：邮路终端 v6</span><br>
+            邮路终端 v6 第七枚邮票
+          </p>
+          <div class="card-enter">Download <span>↓</span></div>
+        </a>
+
         <a href="resources/images/postal-terminal/december.png" class="entry-card download-card" data-download-type="image" data-download-search="december.png png 图像 圣诞节快乐 MERRY CHRISTMAS 邮路终端 v6 第八枚邮票" download>
           <div class="card-kicker">IMAGE // MERRY CHRISTMAS</div>
           <h3 class="card-title">december.png</h3>
@@ -2784,12 +2795,12 @@
 <script src="resources/scripts/text-type.js?v=1"></script>
 <script src="resources/scripts/boot.js?v=3"></script>
 
-<script src="resources/scripts/theme.js?v=3"></script>
+<script src="resources/scripts/theme.js?v=4"></script>
 <script src="resources/scripts/modules.js?v=2"></script>
 <script src="resources/scripts/downloads.js?v=2"></script>
 <script src="resources/scripts/sound-toggle.js"></script>
 <script src="resources/scripts/music-lifecycle.js"></script>
-<script src="resources/scripts/postal-picker.js?v=3"></script>
+<script src="resources/scripts/postal-picker.js?v=4"></script>
    <script src="resources/scripts/decrypt-text.js?v=2"></script>
    <script src="resources/scripts/mobile-carousel.js?v=2"></script>
   <script src="resources/scripts/home.js"></script>

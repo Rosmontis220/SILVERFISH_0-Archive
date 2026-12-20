@@ -538,8 +538,8 @@
     },
     {
       "path": "resources/fonts/source-han-sans-cn-medium-ext.woff2",
-      "bytes": 2684,
-      "sha256": "2ef0449869a605ad66bf41b444faf0f9422767127759b44374913bc2303c028e"
+      "bytes": 2900,
+      "sha256": "01ddb2ebab231ac21f00086fc24363cbde08444628797a4008fbab80baf18b10"
     },
     {
       "path": "resources/fonts/source-han-sans-cn-medium.woff2",
@@ -548,8 +548,8 @@
     },
     {
       "path": "resources/fonts/source-han-serif-cn-heavy-ext.woff2",
-      "bytes": 3552,
-      "sha256": "e55536600149d91a2d74a82dced02e287c31e5e1a5505dc1b572f2d13b664caa"
+      "bytes": 3768,
+      "sha256": "95f43d3b0c756f6bbb80f35455f099d63f48b8c23073ccab2ec8dd7bc73c9b69"
     },
     {
       "path": "resources/fonts/source-han-serif-cn-heavy.woff2",
@@ -585,6 +585,11 @@
       "path": "resources/images/postal-terminal/december.png",
       "bytes": 3741956,
       "sha256": "6b0979643f704f48670d107a4143152b290bfa153f35ab1093ed558e19c3172c"
+    },
+    {
+      "path": "resources/images/postal-terminal/diagnosis.png",
+      "bytes": 3223465,
+      "sha256": "d7e513d5d7cd2000a2b4b1f7b09c7b72555dcbecd1b3e1f0727a2c4a8acfd2fc"
     },
     {
       "path": "resources/images/postal-terminal/return-portrait.jpg",
@@ -708,8 +713,8 @@
     },
     {
       "path": "resources/scripts/postal-console/README.md",
-      "bytes": 1153,
-      "sha256": "36dc6f5753261323261d3d990541e917edb48f7018d64445486f4509543dcc96"
+      "bytes": 1302,
+      "sha256": "8a223188d748eabd3ae8bd00f0a7a039094bcca4b8b9ea0b35b4cd4990f96e1f"
     },
     {
       "path": "resources/scripts/postal-console/console.css",
@@ -718,13 +723,13 @@
     },
     {
       "path": "resources/scripts/postal-console/console.js",
-      "bytes": 15515,
-      "sha256": "082397b6e8073c593eb7cb3bd4085c66cc27044519ded2ee3294f4230fb95c7b"
+      "bytes": 16311,
+      "sha256": "59d810f8bb8e0d23260341e9de352f0f098154b1e42d128ab8894fcae7ca59ed"
     },
     {
       "path": "resources/scripts/postal-picker.js",
-      "bytes": 5853,
-      "sha256": "6b400feba84123d2497a4ee09ca900528bbb5ffd24b5066ab66c7f657150fe22"
+      "bytes": 5866,
+      "sha256": "7230b56cb26c6099f5bc51afc6e050c2e5bfdc035eacace295405c560b288a73"
     },
     {
       "path": "resources/scripts/scroll-engine.js",
@@ -758,8 +763,8 @@
     },
     {
       "path": "resources/scripts/theme.js",
-      "bytes": 5477,
-      "sha256": "62bd4b71ff6c0d3144d4608576121a11c49165b3e8e62e1492fd60d7ee18bcca"
+      "bytes": 5523,
+      "sha256": "b3093da499ad8d699231cd072961801adf1d7b988ccf75f23862090f8b667f8d"
     },
     {
       "path": "resources/scripts/vendor/README.md",
@@ -774,7 +779,7 @@
     {
       "path": "resources/scripts/viewer.js",
       "bytes": 3818,
-      "sha256": "8f185c9555ef049c46f69f2ea639e60d2def8001f9dbdd51be6df1f89bde7096"
+      "sha256": "e34f389a5fc10b76094124aaa05c18448ac7bed40041f5115b8b95d478883250"
     },
     {
       "path": "resources/sfx/legacy/arrow_click.a72c10.mp3",

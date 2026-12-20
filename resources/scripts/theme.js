@@ -40,6 +40,7 @@
       'first-stamp.png': '不需要盖章。',
       'unattributed-attachment.png': '不需要署名。',
       'waiting.png': '不需要等待。',
+      'diagnosis.png': '不需要诊断。',
       'december.png': '不需要过节。',
       'life-flow.mp3': '不需要循环。',
       'starrev-stamp.png': '不需要点亮。',

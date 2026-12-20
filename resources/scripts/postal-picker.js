@@ -34,7 +34,7 @@
         kicker: 'POSTAL // TERMINAL V6',
         key: '邮路终端 v6',
         href: 'viewer.html?path=archive%2Fpostal-terminal%2Fv6%2Findex.html',
-        desc: 'POSTAL ROUTE TERMINAL<br>漫长等待 · 圣诞节快乐<br>第六版 · 14 个加密资源 · 已接入两枚'
+        desc: 'POSTAL ROUTE TERMINAL<br>漫长等待 · 网络诊断 · 圣诞节快乐<br>第六版 · 14 个加密资源 · 新增三枚'
       }
     };
 

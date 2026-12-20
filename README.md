@@ -116,7 +116,7 @@ SILVERFISH_0-Archive/
 
 ## 字体
 
-首页用四份字体，都放在 `resources/fonts/`，全部是子集化后的 woff2，合计约 417 KB：
+首页用四份字体，都放在 `resources/fonts/`，全部是子集化后的 woff2，合计约 418 KB：
 
 | 字体 | 用途 | 文件 | 大小 |
 | --- | --- | --- | --- |
@@ -124,7 +124,7 @@ SILVERFISH_0-Archive/
 | Bender | 编号与计数小字：模块编号、`01 / 09`、分页页码、结果计数、卡片底栏 | `bender.woff2` | 9 KB |
 | 思源黑体 CN Medium | 全部正文与标签：中文正文、说明、归属行、导航、按钮、卡片 kicker、hero 副标题 | `source-han-sans-cn-medium.woff2` | 172 KB |
 | 思源宋体 CN Heavy | 中文标题（真 900）：`series-name` 与 `card-title` | `source-han-serif-cn-heavy.woff2` | 217 KB |
-| 补字包（黑体 / 宋体） | 原子集漏掉的 `例 圈 圣 寄 控 演 漫 诞 驻` 九字，`unicode-range` 限定码位、命中才下载 | `source-han-sans-cn-medium-ext.woff2`、`source-han-serif-cn-heavy-ext.woff2` | 2.6 KB / 3.5 KB |
+| 补字包（黑体 / 宋体） | 原子集漏掉的 `例 圈 圣 寄 控 演 漫 诊 诞 驻` 十字，`unicode-range` 限定码位、命中才下载 | `source-han-sans-cn-medium-ext.woff2`、`source-han-serif-cn-heavy-ext.woff2` | 2.8 KB / 3.7 KB |
 
 Novecento Wide 是明日方舟的主拉丁字体，Bender 是其基建字体；中文正文与标题分别用思源黑体
 Medium 与思源宋体 Heavy。Novecento 刻意只出现在开头，其余拉丁文字一律走思源黑体。
@@ -145,7 +145,7 @@ CSS 按角色分了变量：`--display`（Novecento，仅 hero）、`--title`（
 - 中文只有 500（黑体）与 900（宋体）两个字重，所以**含中文的元素不要把 `font-weight` 设在 600-800**，
   否则浏览器会算法加粗，得到假粗。拉丁侧 Novecento 是真 700、Bender 是真 400，同理不要往上加粗。
 
-子集化按全站文本里的汉字加 ASCII 与常用符号裁剪，原始 19.7 MB 压到 417 KB。文案大幅变动后需要重新生成：
+子集化按全站文本里的汉字加 ASCII 与常用符号裁剪，原始 19.7 MB 压到 418 KB。文案大幅变动后需要重新生成：
 
 ```bash
 pip install brotli   # woff2 输出依赖
@@ -233,7 +233,7 @@ pyftsubset SourceHanSansCN-Medium.otf --text-file=chars.txt \
 上游于 2026-09-20 强制重写历史，旧提交 `6b1ea71` / `b65f684` 被新提交 `710fb72` / `bad843c` / `0df8c37` 取代；
 2026-09-25 追加提交 `8559e6f`（`Add files via upload`），页面与资源大幅扩容；
 2026-09-26 再更新 `976cdaa`（`update`），新增第四枚邮票「未署名附件」与一个加密资源。
-2026-10-03 的 `80cb3ef`（`update`）加入第五枚邮票；2026-12-19 的 `1de0bf8` 与 `d6cf160`（均为 `Add files via upload`）更新页面与加密资源，站内同步接入 06 与 08 两枚新邮票。
+2026-10-03 的 `80cb3ef`（`update`）加入第五枚邮票；2026-12-19 的 `1de0bf8` 与 `d6cf160`（均为 `Add files via upload`）一次加入三枚新邮票与三个加密资源。
 因此本存档按版本分目录保留六代：`archive/postal-terminal/v1/`、`archive/postal-terminal/v2/`、`archive/postal-terminal/v3/`、`archive/postal-terminal/v4/`、`archive/postal-terminal/v5/` 与 `archive/postal-terminal/v6/`。
 
 #### v1（对应上游旧历史 `b65f684`）
@@ -352,19 +352,20 @@ v4 资源解密（v4 目录 `index.html` 载荷内嵌密钥，本存档已实测
 第六版，`index.html` 与 `404.html` 仍逐字节一致（217,954 字节）；上游于 2026-12-19 连发两次 `Add files via upload`，页面与资源已原样保存于 `archive/postal-terminal/v6/`：
 
 - 混淆参数换新：解密后的脚本载荷由 71,201 字节增至 79,510 字节，FNV-1a 校验值 `1022649692`；32 字节异或密钥直接写在 `K` 里，不再带 `.map(x=>x^167)`
-- 素材表由 11 项增至 **14 项**
-- 本次站内接入 **06 漫长等待 / THE LONG WAIT** 与 **08 圣诞节快乐 / MERRY CHRISTMAS** 两枚邮票的解锁，版本号仍只从 v5 升到 **v6**：
+- 素材表由 11 项增至 **14 项**：新增 `waiting.bin`、`diagnosis.bin`、`december.bin`（均为 PNG，AAD 为 `winter/0`、`winter/1`、`winter/2`）
+- 一次新增 **三枚**邮票，仍只把版本号从 v5 升到 **v6**，不拆成 v7/v8：
   - **06 漫长等待 / THE LONG WAIT**（`waiting.bin`，1.8 MB）— 点击进入终端时自动送达；localStorage 键 `sf.winter.0`
+  - **07 网络诊断 / NETWORK DIAGNOSTICS**（`diagnosis.bin`，3.2 MB）— 点击顶部的「收件记录 / 信号报告 / 投递队列」（或已拥有邮票的详情）触发 DNS 错误页，点「网络排查」后沿通路把信号从 12 号节点送到 108 号端点；localStorage 键 `sf.winter.1`
   - **08 圣诞节快乐 / MERRY CHRISTMAS**（`december.bin`，3.7 MB）— 在坐标、提交序列号或路线坐标任一入口输入 `1225`；localStorage 键 `sf.winter.2`
 - 旧存储键全部沿用（`prt_identity_v3`、`prt_first_stamp_v4`、`prt_starrev_v2`、`prt_unposted_gate_v2`、`prt_unattributed_attachment_v1`、`prt_chief_delegate_v1` 等），旧版进度在 v6 继续有效
-- 两枚新邮票解密后的明文 PNG 以规范扩展名放进 `resources/images/postal-terminal/`（`waiting.png`、`december.png`），下载模块由 21 个文件增至 23 个
+- 三张新邮票解密后的明文 PNG 以规范扩展名放进 `resources/images/postal-terminal/`（`waiting.png`、`diagnosis.png`、`december.png`），下载模块由 21 个文件增至 24 个
 
 ### 文件下载 (downloads)
 
 首页第六个模块，把散落在各目录里的随档文件集中成下载入口。`archive/wiki/v1/` 与 `archive/wiki/v2/` 的
-`密码.txt`、`readme.zip` 哈希完全一致，所以只放一份。共 23 个文件，模块上方是分类筛选
+`密码.txt`、`readme.zip` 哈希完全一致，所以只放一份。共 24 个文件，模块上方是分类筛选
 （全部 / 文本 / 音频 / 图像 / 压缩包）与关键词搜索，下面按每页 4 个分页；筛选和搜索作用于
-全部 23 个文件，分页只对筛选后的结果集切页，翻页时卡片按方向从左右滑入。
+全部 24 个文件，分页只对筛选后的结果集切页，翻页时卡片按方向从左右滑入。
 
 每张下载卡片的描述里，「文件大小」那行下方是归属模块行（`.card-source`，等宽小字），再下面是
 文件说明。归属标明这份文件来自首页哪个模块，重名文件靠这一行区分；文件在仓库里的具体位置见
@@ -409,6 +410,7 @@ v4 资源解密（v4 目录 `index.html` 载荷内嵌密钥，本存档已实测
 | `unattributed-attachment.png` | `archive/postal-terminal/v4/` | 3.0 MB，未署名附件，邮路终端 v4 第四枚邮票 |
 | `joint-disposition.bin` | `archive/postal-terminal/v5/` | 2.0 MB，联合处置决议原始加密材料，邮路终端 v5 第五枚邮票 |
 | `waiting.png` | `resources/images/postal-terminal/` | 1.8 MB，漫长等待，邮路终端 v6 第六枚邮票 |
+| `diagnosis.png` | `resources/images/postal-terminal/` | 3.2 MB，网络诊断，邮路终端 v6 第七枚邮票 |
 | `december.png` | `resources/images/postal-terminal/` | 3.7 MB，圣诞节快乐，邮路终端 v6 第八枚邮票 |
 | `avatar_silverfish.jpg` | 根目录 | 9.3 KB，站点头像与图标原图 |
 
