@@ -16,15 +16,15 @@
   /* shadow DOM 里的 @font-face 不会触发下载，这里把字体声明挂到文档级，
      控制台才会用上和首页一致的思源黑体/宋体（含补字包） */
   const fontFile = (name) => new URL('../../fonts/' + name, base).href;
-  const U_RANGE = 'U+4F8B,U+5708,U+5BC4,U+63A7,U+6F14,U+9A7B';
+  const U_RANGE = 'U+4F8B,U+5708,U+5723,U+5BC4,U+63A7,U+6F14,U+6F2B,U+8BDE,U+9A7B';
   const fontStyle = document.createElement('style');
   fontStyle.id = 'postal-console-fonts';
   fontStyle.textContent = [
     `@font-face{font-family:Bender;src:url('${fontFile('bender.woff2')}')}`,
     `@font-face{font-family:SourceHan;src:url('${fontFile('source-han-sans-cn-medium.woff2')}')}`,
     `@font-face{font-family:SourceSerif;src:url('${fontFile('source-han-serif-cn-heavy.woff2')}')}`,
-    `@font-face{font-family:SourceHan;src:url('${fontFile('source-han-sans-cn-medium-ext.woff2')}');unicode-range:${U_RANGE}}`,
-    `@font-face{font-family:SourceSerif;src:url('${fontFile('source-han-serif-cn-heavy-ext.woff2')}');unicode-range:${U_RANGE}}`
+    `@font-face{font-family:SourceHan;src:url('${fontFile('source-han-sans-cn-medium-ext.woff2?v=2')}');unicode-range:${U_RANGE}}`,
+    `@font-face{font-family:SourceSerif;src:url('${fontFile('source-han-serif-cn-heavy-ext.woff2?v=2')}');unicode-range:${U_RANGE}}`
   ].join('');
   document.head.appendChild(fontStyle);
   const viewerHome = script.dataset.viewerHome || '';

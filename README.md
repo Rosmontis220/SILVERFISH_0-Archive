@@ -116,7 +116,7 @@ SILVERFISH_0-Archive/
 
 ## 字体
 
-首页用四份字体，都放在 `resources/fonts/`，全部是子集化后的 woff2，合计约 411 KB：
+首页用四份字体，都放在 `resources/fonts/`，全部是子集化后的 woff2，合计约 417 KB：
 
 | 字体 | 用途 | 文件 | 大小 |
 | --- | --- | --- | --- |
@@ -124,12 +124,12 @@ SILVERFISH_0-Archive/
 | Bender | 编号与计数小字：模块编号、`01 / 09`、分页页码、结果计数、卡片底栏 | `bender.woff2` | 9 KB |
 | 思源黑体 CN Medium | 全部正文与标签：中文正文、说明、归属行、导航、按钮、卡片 kicker、hero 副标题 | `source-han-sans-cn-medium.woff2` | 172 KB |
 | 思源宋体 CN Heavy | 中文标题（真 900）：`series-name` 与 `card-title` | `source-han-serif-cn-heavy.woff2` | 217 KB |
-| 补字包（黑体 / 宋体） | 原子集漏掉的 `例 圈 寄 控 演 驻` 六字，`unicode-range` 限定码位、命中才下载 | `source-han-sans-cn-medium-ext.woff2`、`source-han-serif-cn-heavy-ext.woff2` | 2 KB / 3 KB |
+| 补字包（黑体 / 宋体） | 原子集漏掉的 `例 圈 圣 寄 控 演 漫 诞 驻` 九字，`unicode-range` 限定码位、命中才下载 | `source-han-sans-cn-medium-ext.woff2`、`source-han-serif-cn-heavy-ext.woff2` | 2.6 KB / 3.5 KB |
 
 Novecento Wide 是明日方舟的主拉丁字体，Bender 是其基建字体；中文正文与标题分别用思源黑体
 Medium 与思源宋体 Heavy。Novecento 刻意只出现在开头，其余拉丁文字一律走思源黑体。
 
-补字包从 Noto Sans SC 500 / Noto Serif SC 900（与思源同源、字形一致）里裁出，只覆盖两个原
+补字包直接从思源黑体 CN Medium / 思源宋体 CN Heavy 原字体里裁出，只覆盖两个原
 子集缺失的码位，避免整段中文回落到系统字体；以后新增中文文案可以再用 `fontTools` 读
 `getBestCmap()` 复查。
 
@@ -145,7 +145,7 @@ CSS 按角色分了变量：`--display`（Novecento，仅 hero）、`--title`（
 - 中文只有 500（黑体）与 900（宋体）两个字重，所以**含中文的元素不要把 `font-weight` 设在 600-800**，
   否则浏览器会算法加粗，得到假粗。拉丁侧 Novecento 是真 700、Bender 是真 400，同理不要往上加粗。
 
-子集化按全站文本里的汉字加 ASCII 与常用符号裁剪，原始 19.7 MB 压到 411 KB。文案大幅变动后需要重新生成：
+子集化按全站文本里的汉字加 ASCII 与常用符号裁剪，原始 19.7 MB 压到 417 KB。文案大幅变动后需要重新生成：
 
 ```bash
 pip install brotli   # woff2 输出依赖

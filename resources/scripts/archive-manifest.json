@@ -538,8 +538,8 @@
     },
     {
       "path": "resources/fonts/source-han-sans-cn-medium-ext.woff2",
-      "bytes": 2028,
-      "sha256": "b20fa268e8c2e6bd23b40110d748c137a73f946036a0e1fb0e92050cff3a4f31"
+      "bytes": 2684,
+      "sha256": "2ef0449869a605ad66bf41b444faf0f9422767127759b44374913bc2303c028e"
     },
     {
       "path": "resources/fonts/source-han-sans-cn-medium.woff2",
@@ -548,8 +548,8 @@
     },
     {
       "path": "resources/fonts/source-han-serif-cn-heavy-ext.woff2",
-      "bytes": 2616,
-      "sha256": "7e9f0ca51ce150638d7226c4afdc884be313e474659506515a4427f1dce51ac8"
+      "bytes": 3552,
+      "sha256": "e55536600149d91a2d74a82dced02e287c31e5e1a5505dc1b572f2d13b664caa"
     },
     {
       "path": "resources/fonts/source-han-serif-cn-heavy.woff2",
@@ -718,8 +718,8 @@
     },
     {
       "path": "resources/scripts/postal-console/console.js",
-      "bytes": 15486,
-      "sha256": "1a1c6b9b1199c1970b99710ee30c68fd38934552781d448742ca0f55f01dbb1e"
+      "bytes": 15515,
+      "sha256": "082397b6e8073c593eb7cb3bd4085c66cc27044519ded2ee3294f4230fb95c7b"
     },
     {
       "path": "resources/scripts/postal-picker.js",
@@ -774,7 +774,7 @@
     {
       "path": "resources/scripts/viewer.js",
       "bytes": 3818,
-      "sha256": "b2d889ff528c388ecdc78fd56dfb9708d9cb900cbb22b8b6a87508f301754c94"
+      "sha256": "8f185c9555ef049c46f69f2ea639e60d2def8001f9dbdd51be6df1f89bde7096"
     },
     {
       "path": "resources/sfx/legacy/arrow_click.a72c10.mp3",
